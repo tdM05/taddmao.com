@@ -16,7 +16,7 @@ export const fields = [
       {
         title: "Does the Proof Prove It That Way? Faithful Formalization of Elements Proofs",
         desc:
-          "Under review at AAAI-27. Developed a methodology to formalize mathematical proofs in Lean, focusing on Euclidean geometry. Advised by Ziyang Li (Johns Hopkins) & Xujie Si (Toronto).",
+          "Preprint. Developed a methodology to formalize mathematical proofs in Lean, focusing on Euclidean geometry. Advised by Ziyang Li (Johns Hopkins) & Xujie Si (Toronto).",
         media: null,
         href: "https://arxiv.org/abs/2608.15432",
         linkText: "read the preprint",
