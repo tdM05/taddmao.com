@@ -54,9 +54,9 @@ export const fields = [
         linkText: "with Prof. Xujie Si",
       },
       {
-        title: "CRA Outstanding Undergraduate Researcher — Nominee",
+        title: "CRA Outstanding Undergraduate Researcher — Honorable Mention",
         desc:
-          "Nominated by the University of Toronto's Department of Computer Science (2026).",
+          "A North America–wide award from the Computing Research Association; nominated by the University of Toronto's Department of Computer Science (2026–2027).",
         media: null,
         href: null,
         linkText: null,
