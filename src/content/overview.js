@@ -24,10 +24,10 @@ export const fields = [
       {
         title: "Aligning Faithfulness for Theory-Scale Autoformalization",
         desc:
-          "Under review at ICLR 2027. We created a benchmark and method for judging whether an AI's formal translation of math actually says what the original words meant, and pinpointing where it goes wrong. Advised by Ziyang Li (Johns Hopkins) & Xujie Si (Toronto).",
+          "Accepted at ICLR 2027. We created a benchmark and method for judging whether an AI's formal translation of math actually says what the original words meant, and pinpointing where it goes wrong. Advised by Ziyang Li (Johns Hopkins) & Xujie Si (Toronto).",
         media: null,
         href: "https://arxiv.org/abs/2610.18498",
-        linkText: "read the preprint",
+        linkText: "arXiv",
       },
       {
         title: "Agent Interest and Capability: When Does Decentralized Value Learning Scale?",
